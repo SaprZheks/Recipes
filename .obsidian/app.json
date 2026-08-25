@@ -13,5 +13,6 @@
   "newLinkFormat": "relative",
   "defaultViewMode": "preview",
   "focusNewTab": true,
-  "showUnsupportedFiles": false
+  "showUnsupportedFiles": false,
+  "useMarkdownLinks": true
 }
