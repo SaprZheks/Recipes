@@ -3,5 +3,6 @@
   "explorer-hider",
   "runjs",
   "automation",
-  "obsidian-meta-bind-plugin"
+  "obsidian-meta-bind-plugin",
+  "js-engine"
 ]
